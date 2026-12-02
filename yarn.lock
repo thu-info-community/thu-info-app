@@ -2242,9 +2242,9 @@
   integrity sha512-XgJQJDFUycmqSX+MH7vTcRigQwEIQNLIu1GvOngCZRwlSV2mF61UzeruSmmHwkBcGnHZFXkKg9fil0FQVfyglw==
 
 "@react-native-clipboard/clipboard@^1.16.2":
-  version "1.17.1"
-  resolved "https://registry.yarnpkg.com/@react-native-clipboard/clipboard/-/clipboard-1.17.1.tgz#60e78106e2fbb09b0294ec197befdd1f1ec42d79"
-  integrity sha512-PsnDv2iU3gliNMQWrrO1JJ+orLdlZSVY4DM8KmLIqrn3a6l8OK+XgL2iXPnyTQT7hRs+Es+oeCX/Ah3tk7oBTg==
+  version "1.17.2"
+  resolved "https://registry.yarnpkg.com/@react-native-clipboard/clipboard/-/clipboard-1.17.2.tgz#e21f0026d3c2aefa846b599f918d2eb3f116a379"
+  integrity sha512-QiV/YmV/6rY7g4P9iBVn6Pk8FPmxN69JeEevmoeci/QPEak33GxyfstuUCjxrL1D7Wm83emLfzXIoEuII+9AHg==
 
 "@react-native-community/blur@4.4.1":
   version "4.4.1"
