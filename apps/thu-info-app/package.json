@@ -23,7 +23,7 @@
 		"version": "node .increment.js"
 	},
 	"dependencies": {
-		"@ai-sdk/provider": "4.0.39",
+		"@ai-sdk/provider": "4.0.40",
 		"@microsoft/signalr": "11.0.0",
 		"@preeternal/react-native-cookie-manager": "7.0.0",
 		"@react-native-async-storage/async-storage": "3.1.1",
