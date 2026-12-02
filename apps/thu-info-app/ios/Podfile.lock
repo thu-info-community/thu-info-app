@@ -2048,7 +2048,7 @@ PODS:
     - React-utils (= 0.88.1)
     - ReactNativeDependencies
   - ReactNativeDependencies (0.88.1)
-  - RNCClipboard (1.17.1):
+  - RNCClipboard (1.17.2):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
@@ -2765,7 +2765,7 @@ SPEC CHECKSUMS:
   ReactCodegen: 670bfd7c360cad80ab1451a1a3d163110d8ecc04
   ReactCommon: b63ce798b898ed77c6cfdeb80b18080161f52ed5
   ReactNativeDependencies: a5164c3ebbe90d992022b5d9cbabbf770a6d7d05
-  RNCClipboard: 5c1debf2e61db8a59d3475ca21502118e3ec8ea2
+  RNCClipboard: bb66681a9db1a732ea041a46968699bb5e54ae55
   RNDeviceInfo: 4c852998208b60dc192ae3529e5867817719ad1e
   RNGestureHandler: 747442c7d5da16953c43ad69f222b0eaa40506bb
   RNKeychain: 8dcecf6c80b6f6d949e87ce0fa09a7e507bf8582
