@@ -2142,7 +2142,7 @@ PODS:
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
-  - RNPermissions (5.7.0):
+  - RNPermissions (5.7.1):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
@@ -2770,7 +2770,7 @@ SPEC CHECKSUMS:
   RNGestureHandler: d876bfb330b845e146eb1ac19bd191bbef439d15
   RNKeychain: 8dcecf6c80b6f6d949e87ce0fa09a7e507bf8582
   RNLocalize: 919a301f1ec7130f4e6a19c176c8c72979abd92d
-  RNPermissions: dcf6f21a0273dfbdb1c209f1e58921e7f85924e0
+  RNPermissions: 3c1742dc814bd47f1813e2ba79aa4f3873bd1cd3
   RNScreens: 18f97792774f5a95f9fccd4f9d39573cac31ccb4
   RNShare: 8daf0e7ad8d877861ddfa50c97140c0bc3af976e
   RNSnackbar: b5f26d046a4b571e2e687b3ec2ba79d4d018a862
