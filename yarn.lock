@@ -9288,10 +9288,10 @@ react-native-polyfill-globals@3.1.0:
   resolved "https://registry.yarnpkg.com/react-native-polyfill-globals/-/react-native-polyfill-globals-3.1.0.tgz#da7f6c695cd2360096b9a233c4e711d91f1542f8"
   integrity sha512-6ACmV1SjXvZP2LN6J2yK58yNACKddcvoiKLrSQdISx32IdYStfdmGXrbAfpd+TANrTlIaZ2SLoFXohNwhnqm/w==
 
-react-native-qrcode-svg@6.3.57:
-  version "6.3.57"
-  resolved "https://registry.yarnpkg.com/react-native-qrcode-svg/-/react-native-qrcode-svg-6.3.57.tgz#fda116e6f1465f085a71a0240b068de6aafd19ce"
-  integrity sha512-ECrlQNPddS3Pdv0MdYou+J+B2Uvmt+0HyKNfX28kbfxQnUnKWSonMIBS5lVofTxShYzB4U10snFaNfnZWstCOw==
+react-native-qrcode-svg@6.3.59:
+  version "6.3.59"
+  resolved "https://registry.yarnpkg.com/react-native-qrcode-svg/-/react-native-qrcode-svg-6.3.59.tgz#1925b66e221e9c27a287c55e161f9fca669cdcf5"
+  integrity sha512-zTJhuY9T9N7BgdlldeqGBktsyuKi6C5FTPD1ZlLoQwTZo7r7GjyZX8DELPvTRf4hU4DlaUli1hpxyGNqZ/cVJQ==
   dependencies:
     prop-types "^15.8.0"
     qrcode "^1.5.4"
