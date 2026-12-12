@@ -6245,9 +6245,9 @@ iconv-lite@0.7.3, iconv-lite@^0.7.2, iconv-lite@^0.7.3, iconv-lite@~0.7.0:
     safer-buffer ">= 2.1.2 < 3.0.0"
 
 ics@^3.8.1:
-  version "3.12.4"
-  resolved "https://registry.yarnpkg.com/ics/-/ics-3.12.4.tgz#4f6e8c17827f6a560abbb249ae0543febd8287e6"
-  integrity sha512-MvgtPxLNki5houXv2rSbtwrr06vP6TdEjSDdLBsbGpyd+ObblAb2X9qAynr9Tgo6Kt3LUFBBMzT0pp+mrUpIcw==
+  version "3.13.0"
+  resolved "https://registry.yarnpkg.com/ics/-/ics-3.13.0.tgz#db2fcd8ec680f71aeec40a69df68b0bcb890449d"
+  integrity sha512-5n3cSJj4dGFNuE1ZJEy+yviWrQ/5uWF9UhcrQBEF4aUGbLR6z5kxBhXvISXBzSWlYYp6UIt9o99I0KBbMGLMOg==
   dependencies:
     nanoid "^3.1.23"
     runes2 "^1.1.2"
