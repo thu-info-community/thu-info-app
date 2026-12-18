@@ -7,36 +7,36 @@
   resolved "https://registry.yarnpkg.com/@aashutoshrathi/word-wrap/-/word-wrap-1.2.6.tgz#bd9154aec9983f77b3a034ecaa015c2e4201f6cf"
   integrity sha512-1Yjs2SvM8TflER/OD3cOjhWWOZb58A2t7wpE2S9XfBYTiIl+XFhQG2bjy4Pu1I+EAlCNUzRDYDdFwFYUKvXcIA==
 
-"@ai-sdk/gateway@4.0.167":
-  version "4.0.167"
-  resolved "https://registry.yarnpkg.com/@ai-sdk/gateway/-/gateway-4.0.167.tgz#4c75131689d3b05169c4ac4700dd77bdee79de33"
-  integrity sha512-VonYPckLc/AtydRUcgEj0NbazkY65uHBcpp/V1KyIPpofIqL+HaP2hjf86qRq7GLPuhDQtoxQi0JUW3rtqipSg==
+"@ai-sdk/gateway@4.0.175":
+  version "4.0.175"
+  resolved "https://registry.yarnpkg.com/@ai-sdk/gateway/-/gateway-4.0.175.tgz#9f2f63582fc0851848f90cb5724f61f90ed6b184"
+  integrity sha512-2vp2xuRxAwXhM9xt3MI5ZW0btXgLO35NQuSbtHw20OBoCy7e5Eiv6zYD6BY26EQL9zEE4alCm8arZnVlpj5SnA==
   dependencies:
-    "@ai-sdk/provider" "4.0.40"
-    "@ai-sdk/provider-utils" "5.0.92"
-    "@vercel/oidc" "3.2.0"
+    "@ai-sdk/provider" "4.0.43"
+    "@ai-sdk/provider-utils" "5.0.96"
+    "@vercel/oidc" "6.0.3"
 
-"@ai-sdk/provider-utils@5.0.92":
-  version "5.0.92"
-  resolved "https://registry.yarnpkg.com/@ai-sdk/provider-utils/-/provider-utils-5.0.92.tgz#2239647317751af577212b3fdb5a4b50df670be7"
-  integrity sha512-Eg94P7wF2/iaVn5hYcpbfCbvy+6PO9e7srTQS9+6sx/rXyzcP00iOrTz4inRjfsV5m+csThYt5jg6WR04GLY/g==
+"@ai-sdk/provider-utils@5.0.96":
+  version "5.0.96"
+  resolved "https://registry.yarnpkg.com/@ai-sdk/provider-utils/-/provider-utils-5.0.96.tgz#8661978ed575d0a54ea220250056819624692b8f"
+  integrity sha512-/Yj9xAWB2n/hC5PGYnQZJwahxo0Q5/oTbyX59AC8bscProOFbJ9flhFHHy0iaY/bWifKSziaeZYeimqn0EY5Rg==
   dependencies:
-    "@ai-sdk/provider" "4.0.40"
+    "@ai-sdk/provider" "4.0.43"
     "@standard-schema/spec" "^1.1.0"
     "@workflow/serde" "4.1.0"
     eventsource-parser "^3.1.1"
-
-"@ai-sdk/provider@4.0.40":
-  version "4.0.40"
-  resolved "https://registry.yarnpkg.com/@ai-sdk/provider/-/provider-4.0.40.tgz#d2893156cf311412318117cb059fe69d8d88dad9"
-  integrity sha512-NtOF+ZFG6L1LIADoPAWy3yKMJgUOMlnB26eF/Qo9G5rMT6QkorqjJ03jX+i0t0Qm8fpC6ZkL7cInn92r6cmngA==
-  dependencies:
-    json-schema "^0.4.0"
 
 "@ai-sdk/provider@4.0.42":
   version "4.0.42"
   resolved "https://registry.yarnpkg.com/@ai-sdk/provider/-/provider-4.0.42.tgz#ca84dee7837837fa13448c470f97578e1d4b1bde"
   integrity sha512-hfYfaDo18341zYMhsVHZdM6B0RpLxts4Cc45855/PI+LGRVIbebPvpqpsbGtHpMOsL3hMHw8EKDG+wXPinl0vw==
+  dependencies:
+    json-schema "^0.4.0"
+
+"@ai-sdk/provider@4.0.43":
+  version "4.0.43"
+  resolved "https://registry.yarnpkg.com/@ai-sdk/provider/-/provider-4.0.43.tgz#5dbe1f5f898a40846800cebef9c139692e9ebf27"
+  integrity sha512-DjOYOdZ3dzi5aexmgNpea2TXVOCFqgnfpMmOovSzo8QOXwVLHI4PiG6Xm6YPL283bcPzJ/lfv1QTtdD0HnzTmg==
   dependencies:
     json-schema "^0.4.0"
 
@@ -3238,10 +3238,28 @@
   resolved "https://registry.yarnpkg.com/@unrs/resolver-binding-win32-x64-msvc/-/resolver-binding-win32-x64-msvc-1.12.2.tgz#72da0da48d72b1e87831b9c0308931d3f4669027"
   integrity sha512-nAB74NfSNKknqQ1RrYj6uz8FcXEomu/MATJZxh/x+BArzN2U3JbOYC0APYzUIGhVY3m5hRxA8VPNdPBoG8txlA==
 
-"@vercel/oidc@3.2.0":
-  version "3.2.0"
-  resolved "https://registry.yarnpkg.com/@vercel/oidc/-/oidc-3.2.0.tgz#5782a4d4904443f015808705b5537cf9c3b68528"
-  integrity sha512-UycprH3T6n3jH0k44NHMa7pnFHGu/N05MjojYr+Mc6I7obkoLIJujSWwin1pCvdy/eOxrI/l3uDLQsmcrOb4ug==
+"@vercel/cli-config@0.6.1":
+  version "0.6.1"
+  resolved "https://registry.yarnpkg.com/@vercel/cli-config/-/cli-config-0.6.1.tgz#ecc7e1f0950fcc0f41943d89e4d0cffd2caa8ee1"
+  integrity sha512-2hW9CjHi0Ry+94F6BKIqVJg3s5X9Pe80AOHns3lNHaM3R/GLh5xVsOi0sY2uo97Vd6F50OmKaYKYt12BdMF5Ww==
+  dependencies:
+    xdg-app-paths "5.1.0"
+    zod "^4.6.6"
+
+"@vercel/cli-exec@2.0.2":
+  version "2.0.2"
+  resolved "https://registry.yarnpkg.com/@vercel/cli-exec/-/cli-exec-2.0.2.tgz#17ae4aa75b82fbd3d362ded7af6586c05c0e7336"
+  integrity sha512-aHF6cO0yruJlX3qAQ3PvPMmOE089gIeWCMFmfqSXOpFPtBaHkh8Tdf2+k7dFDW8qzjWNpG9i7vFNrsYO2m8ywA==
+  dependencies:
+    execa "5.1.1"
+
+"@vercel/oidc@6.0.3":
+  version "6.0.3"
+  resolved "https://registry.yarnpkg.com/@vercel/oidc/-/oidc-6.0.3.tgz#93bb2f7f6ec1d37a466130d8afa739fa3f78e5cc"
+  integrity sha512-fZ1vuZwhE7QKQgMJyyS4gb/cE8nWrQx1GdANKe6IoflYa0LwzC6PvUW2F3tWQkWMgKoEQ31ouZP6ZugBhKVsaA==
+  dependencies:
+    "@vercel/cli-config" "0.6.1"
+    "@vercel/cli-exec" "2.0.2"
 
 "@vscode/sudo-prompt@^9.0.0":
   version "9.3.1"
@@ -3444,14 +3462,14 @@ agent-base@^7.1.2:
   resolved "https://registry.yarnpkg.com/agent-base/-/agent-base-7.1.3.tgz#29435eb821bc4194633a5b89e5bc4703bafc25a1"
   integrity sha512-jRR5wdylq8CkOe6hei19GGZnxM6rBGwFl3Bg0YItGDimvjGtAvdZk4Pu6Cl4u4Igsws4a1fd1Vq3ezrhn4KmFw==
 
-ai@7.1.5:
-  version "7.1.5"
-  resolved "https://registry.yarnpkg.com/ai/-/ai-7.1.5.tgz#18d5cd55f85b154a5aaf21398cdadd255b59f31e"
-  integrity sha512-6d/PNtC8xld2BgqLedvrjTfGuR3i8Blw3kWFdQzUb2cvYBgtujIqrE5qMG1uHdMZfLkUipUBHmGYdNLO4gKWyg==
+ai@7.1.14:
+  version "7.1.14"
+  resolved "https://registry.yarnpkg.com/ai/-/ai-7.1.14.tgz#67a9b8ced350142b650deacb4b92b5a58078478d"
+  integrity sha512-2TSXDKTcXNNyoxPfvHw+5u1ujneTTbfisU/uP3T3sqdUJBJ7bG7JQI/uoR5u3rK4TIyj6s20zTzYHHgRf0wpBg==
   dependencies:
-    "@ai-sdk/gateway" "4.0.167"
-    "@ai-sdk/provider" "4.0.40"
-    "@ai-sdk/provider-utils" "5.0.92"
+    "@ai-sdk/gateway" "4.0.175"
+    "@ai-sdk/provider" "4.0.43"
+    "@ai-sdk/provider-utils" "5.0.96"
 
 ajv-formats@^3.0.1:
   version "3.0.1"
@@ -5490,7 +5508,7 @@ execa@10.2.1:
     which-command "^0.1.0"
     yoctocolors "^2.2.0"
 
-execa@^5.0.0, execa@^5.1.1:
+execa@5.1.1, execa@^5.0.0, execa@^5.1.1:
   version "5.1.1"
   resolved "https://registry.yarnpkg.com/execa/-/execa-5.1.1.tgz#f80ad9cbf4298f7bd1d4c9555c21e93741c411dd"
   integrity sha512-8uSpZZocAZRBAPIEINJj3Lo9HyGitllczc27Eh5YYojjMFMn8yHMDMaUHE2Jqfq05D/wucwI4JGURyXt1vchyg==
@@ -8629,6 +8647,11 @@ os-browserify@^0.3.0:
   resolved "https://registry.yarnpkg.com/os-browserify/-/os-browserify-0.3.0.tgz#854373c7f5c2315914fc9bfc6bd8238fdda1ec27"
   integrity sha512-gjcpUc3clBf9+210TRaDWbf+rZZZEshZ+DlXMRCeAjp0xhTrnQsKHypIy1J3d5hKdUzj69t708EHtU8P6bUn0A==
 
+os-paths@^4.0.1:
+  version "4.4.0"
+  resolved "https://registry.yarnpkg.com/os-paths/-/os-paths-4.4.0.tgz#2908b5bcb60cbfe3afb869292281a2a6b2f77ebe"
+  integrity sha512-wrAwOeXp1RRMFfQY8Sy7VaGVmPocaLwSFOYCGKSyo8qmJ+/yaafCl5BCA1IQZWqFSRBrKDYFeR9d/VyQzfH/jg==
+
 own-keys@^1.0.1:
   version "1.0.1"
   resolved "https://registry.yarnpkg.com/own-keys/-/own-keys-1.0.1.tgz#e4006910a2bf913585289676eebd6f390cf51358"
@@ -11182,6 +11205,20 @@ ws@^7, ws@^7.5.10:
   resolved "https://registry.yarnpkg.com/ws/-/ws-7.5.14.tgz#b98527f7f986756dc9507b293e3be8ac2309c356"
   integrity sha512-u9Oi2nQ8SZnTUAf6spLLKF5TyqoG3Nbbrd4ai6Sjo4P24bycDewhQqtNMIg4bFpnpH/TD4qk4IuAVhT0HIIqug==
 
+xdg-app-paths@5.1.0:
+  version "5.1.0"
+  resolved "https://registry.yarnpkg.com/xdg-app-paths/-/xdg-app-paths-5.1.0.tgz#f52f724f91e88244148c085c09bcd396443d8cae"
+  integrity sha512-RAQ3WkPf4KTU1A8RtFx3gWywzVKe00tfOPFfl2NDGqbIFENQO4kqAJp7mhQjNj/33W5x5hiWWUdyfPq/5SU3QA==
+  dependencies:
+    xdg-portable "^7.0.0"
+
+xdg-portable@^7.0.0:
+  version "7.3.0"
+  resolved "https://registry.yarnpkg.com/xdg-portable/-/xdg-portable-7.3.0.tgz#c6b1610de806a2ca1fe65727d5f8402c295d2e96"
+  integrity sha512-sqMMuL1rc0FmMBOzCpd0yuy9trqF2yTTVe+E9ogwCSWQCdDEtQUwrZPT6AxqtsFGRNxycgncbP/xmOOSPw5ZUw==
+  dependencies:
+    os-paths "^4.0.1"
+
 xml-naming@^0.3.0:
   version "0.3.0"
   resolved "https://registry.yarnpkg.com/xml-naming/-/xml-naming-0.3.0.tgz#46c1e18bfe2858479982dd2accf34d16e749eda2"
@@ -11307,7 +11344,7 @@ yup@^1.2.0:
   resolved "https://registry.yarnpkg.com/zod-validation-error/-/zod-validation-error-4.0.2.tgz#bc605eba49ce0fcd598c127fee1c236be3f22918"
   integrity sha512-Q6/nZLe6jxuU80qb/4uJ4t5v2VEZ44lzQjPDhYJNztRQ4wyWc6VF3D3Kb/fAuPetZQnhS3hnajCf9CsWesghLQ==
 
-zod@4.6.7, "zod@^3.25.0 || ^4.0.0":
+zod@4.6.7, "zod@^3.25.0 || ^4.0.0", zod@^4.6.6:
   version "4.6.7"
   resolved "https://registry.yarnpkg.com/zod/-/zod-4.6.7.tgz#e806cf64a7f4e37635ce9f2f52c04c3766f75e5b"
   integrity sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg==
