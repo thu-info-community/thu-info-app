@@ -1,4 +1,8 @@
 export default {
+	storageRecoveryTitle: "Unable to restore sign-in information",
+	storageRecoveryMessage: "Try unlocking your device and retrying. Giving up may cause you to lose saved credentials, trusted device status and your app passcode. You may need to sign in again.",
+	storageRecoveryAbandon: "Give up",
+	storageRecoveryRetry: "Retry",
 	thos: "Online Services",
 	thosActive: "Active Tasks",
 	thosTodo: "My Tasks",
