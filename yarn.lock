@@ -26,13 +26,6 @@
     "@workflow/serde" "4.1.0"
     eventsource-parser "^3.1.1"
 
-"@ai-sdk/provider@4.0.42":
-  version "4.0.42"
-  resolved "https://registry.yarnpkg.com/@ai-sdk/provider/-/provider-4.0.42.tgz#ca84dee7837837fa13448c470f97578e1d4b1bde"
-  integrity sha512-hfYfaDo18341zYMhsVHZdM6B0RpLxts4Cc45855/PI+LGRVIbebPvpqpsbGtHpMOsL3hMHw8EKDG+wXPinl0vw==
-  dependencies:
-    json-schema "^0.4.0"
-
 "@ai-sdk/provider@4.0.43":
   version "4.0.43"
   resolved "https://registry.yarnpkg.com/@ai-sdk/provider/-/provider-4.0.43.tgz#5dbe1f5f898a40846800cebef9c139692e9ebf27"
