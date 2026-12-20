@@ -24,7 +24,7 @@ PODS:
     - Yoga
   - boost (1.84.0):
     - ReactNativeDependencies
-  - CookieManager (7.0.0):
+  - CookieManager (7.1.1):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
@@ -2671,7 +2671,7 @@ EXTERNAL SOURCES:
 SPEC CHECKSUMS:
   AsyncStorage: d6deeca6c42d671c57f78abf400aad622f13bb75
   boost: 8502bfdc46e2804408af2e163049ece181009af4
-  CookieManager: 7024ecea9a03ad20b378d045b77603f51d68e0d4
+  CookieManager: 55baf59750e7d21dbed481cbf50ca1d8f7e35517
   DoubleConversion: 501a575c40c0b50c89685762dd3e415e6bb26fb0
   fast_float: 7c925d1cebf8328d4018d061f49377e9f887e3b4
   FBLazyVector: 07cb4c5b92110c132f2bb73b908e87f35cbe0a19
