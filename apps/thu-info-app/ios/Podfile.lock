@@ -1,5 +1,5 @@
 PODS:
-  - AsyncStorage (3.1.1):
+  - AsyncStorage (3.2.1):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
@@ -2669,7 +2669,7 @@ EXTERNAL SOURCES:
     :path: build/rncore-facades/Yoga
 
 SPEC CHECKSUMS:
-  AsyncStorage: d6deeca6c42d671c57f78abf400aad622f13bb75
+  AsyncStorage: b512e54ae5554eee7e5f934af41f89b50f03f3ea
   boost: 8502bfdc46e2804408af2e163049ece181009af4
   CookieManager: 55baf59750e7d21dbed481cbf50ca1d8f7e35517
   DoubleConversion: 501a575c40c0b50c89685762dd3e415e6bb26fb0
