@@ -2224,10 +2224,10 @@
   resolved "https://registry.yarnpkg.com/@preeternal/react-native-cookie-manager/-/react-native-cookie-manager-7.1.1.tgz#98cbefd2b0d35ca7626013b15d0ba2cac4457c82"
   integrity sha512-jVTQh8V+OyBSXgx8X1oB07S1TjL6s3ATd5bvHcPpm1hRROorwrqt3iD6MhCbHZaBKSqRASv9ULu0hMakYhMWXQ==
 
-"@react-native-async-storage/async-storage@3.1.1":
-  version "3.1.1"
-  resolved "https://registry.yarnpkg.com/@react-native-async-storage/async-storage/-/async-storage-3.1.1.tgz#051caeb93919260041e53165f1b6c8a975b15105"
-  integrity sha512-z+PnLz1n6ECKhgoHZHkfc+dijXZEyZnNFSajbtE0NEbsJhmX8x9GlOeiMQIKX2E4DUqPSgfIh4FYBv1M49KgPQ==
+"@react-native-async-storage/async-storage@3.2.1":
+  version "3.2.1"
+  resolved "https://registry.yarnpkg.com/@react-native-async-storage/async-storage/-/async-storage-3.2.1.tgz#520c790b0209a92ac836413744f754dcc4b84b07"
+  integrity sha512-ABEpC0ITELBoDXh2Xgam+C9ag/wsAysNbvWglHkTpqSHIn2tTjf1/3z8fVCuTx/HImYdvUOnf5T9ZEVhrHhiXA==
   dependencies:
     idb "8.0.3"
 
