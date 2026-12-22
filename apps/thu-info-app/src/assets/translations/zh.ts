@@ -465,6 +465,7 @@ export default {
 	scheduleCourseTypeUnknown: "未知",
 	saveSucceed: "保存成功",
 	permissionDenied: "获取权限失败",
+	shareFailRetry: "分享失败，请重试",
 	saveFailRetry: "保存失败，请重试",
 	chooseOdd: "选单周",
 	notOdd: "不选单周",
