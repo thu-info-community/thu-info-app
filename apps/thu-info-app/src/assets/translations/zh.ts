@@ -1,4 +1,8 @@
 export default {
+	storageRecoveryTitle: "无法恢复登录信息",
+	storageRecoveryMessage: "请尝试解锁设备后重试。放弃恢复可能导致登录信息、设备信任和应用密码丢失，届时需要重新登录。",
+	storageRecoveryAbandon: "放弃",
+	storageRecoveryRetry: "重试",
 	thos: "在线服务",
 	thosActive: "在办事务",
 	thosTodo: "待我处理",

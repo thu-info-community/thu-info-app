@@ -46,6 +46,7 @@ import DeviceInfo from "react-native-device-info";
 import { deepseekReducer, DeepseekState } from "./slices/deepseek.ts";
 import {getSerializableEntries, isSerializable} from "./serializable";
 import type {RootStackParamList} from "../components/Root";
+import {createStorageRecovery} from "./storageRecovery";
 import {sanitizeAuth, migrateAuthStorage} from "./authPersistence";
 import {createPasskeyAuthenticator} from "../utils/passkeyNative";
 import {waitForPasskeyInteraction} from "../utils/passkeyInteraction";
@@ -115,6 +116,15 @@ AppState.addEventListener("change", (state) => {
 
 const KeychainStorage = Platform.OS === "android" || Platform.OS === "ios" ? createKeychainStorage() : AsyncStorage;
 
+const storageRecovery = createStorageRecovery(() => new Promise<boolean>((resolve) => {
+	const language = currState().config.language;
+	const strings = language === "zh" || (language !== "en" && getLocales()[0].languageTag.startsWith("zh")) ? zh : en;
+	Alert.alert(strings.storageRecoveryTitle, strings.storageRecoveryMessage, [
+		{text: strings.storageRecoveryAbandon, style: "destructive", onPress: () => resolve(false)},
+		{text: strings.storageRecoveryRetry, onPress: () => resolve(true)},
+	], {cancelable: false});
+}));
+
 export interface State {
 	auth: AuthState;
 	schedule: ScheduleState;
@@ -132,6 +142,7 @@ const rootReducer = combineReducers({
 	auth: persistReducer(
 		{
 			keyPrefix: "com.unidy2002.thuinfo.persist.auth.",
+			...storageRecovery.persistOptions,
 			storage: KeychainStorage,
 			key: "auth",
 			// Missing persisted fields must remain detectable by the upgrade migration.
@@ -144,6 +155,7 @@ const rootReducer = combineReducers({
 	credentials: persistReducer(
 		{
 			keyPrefix: "com.unidy2002.thuinfo.persist.credentials.",
+			...storageRecovery.persistOptions,
 			storage: KeychainStorage,
 			key: "credentials",
 		},
@@ -256,11 +268,10 @@ store.subscribe(() => {
 });
 
 // Complete the migration before nested and root reducers start reading storage.
-export const authStorageReady = migrateAuthStorage(AsyncStorage, KeychainStorage)
-	.catch(() => {
-		Alert.alert("登录信息", "登录信息未能恢复，请重新登录。");
-	})
-	.then(() => persistor.persist());
+export const authStorageReady = storageRecovery
+	.run(() => migrateAuthStorage(AsyncStorage, KeychainStorage))
+	// After giving up, continue with the existing nested storage as before.
+	.then(() => persistor.persist(), () => persistor.persist());
 
 export const currState = () => store.getState() as State;
 
