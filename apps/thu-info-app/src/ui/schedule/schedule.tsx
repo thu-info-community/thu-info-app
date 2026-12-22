@@ -61,7 +61,7 @@ import {
 	Semester,
 } from "@thu-info/lib/src/models/schedule/calendar";
 import {exportScheduleToICS} from "../../utils/calendar";
-import Share from "react-native-share";
+import {shareFile} from "../../utils/shareFile";
 import {
 	ScheduleAddModal,
 	ScheduleEditParams,
@@ -615,7 +615,7 @@ export const ScheduleScreen = () => {
 					});
 				} else {
 					// Manual share
-					await Share.open({
+					const shared = await shareFile({
 						title: getStr("scheduleExportICS"),
 						url: `file://${result.filePath}`,
 						type: "text/calendar",
@@ -623,6 +623,7 @@ export const ScheduleScreen = () => {
 						subject:
 							getStr("scheduleICSFileName") + " - " + semester.semesterName,
 					});
+					if (!shared) return;
 
 					Snackbar.show({
 						text: getStr("scheduleICSGenerated"),

@@ -122,7 +122,7 @@ import {ScheduleSyncScreen} from "../ui/schedule/scheduleSync";
 import {LoginScreen} from "../ui/settings/login";
 import {useSelector} from "react-redux";
 import {useHasAppUpdate} from "../utils/checkUpdate";
-import Share from "react-native-share";
+import {shareFile} from "../utils/shareFile";
 import {NetworkScreen} from "../ui/home/network";
 import {NetworkDetailScreen as NetworkDetailScreen} from "../ui/home/networkDetail";
 import {NetworkOnlineDevicesScreen as NetworkOnlineDevicesScreen} from "../ui/home/networkOnlineDevices";
@@ -675,7 +675,7 @@ export const Root = () => {
 					headerRight: () => (
 						<HeaderActionButton
 							onPress={() => {
-								Share.open({
+								shareFile({
 									url: `data:application/pdf;base64,${base64}`,
 									filename,
 								});

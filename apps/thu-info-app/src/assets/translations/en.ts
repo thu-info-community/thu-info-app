@@ -491,6 +491,7 @@ export default {
 	scheduleCourseTypeUnknown: "Unknown",
 	saveSucceed: "Successfully saved.",
 	permissionDenied: "Permission denied.",
+	shareFailRetry: "Sharing failed. Please try again.",
 	saveFailRetry: "Exception occurred when saving. Please retry.",
 	chooseOdd: "Odd",
 	notOdd: "No Odd",

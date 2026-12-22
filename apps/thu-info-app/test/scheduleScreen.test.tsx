@@ -12,6 +12,8 @@ import {
 import {Provider} from "react-redux";
 import {configureStore} from "@reduxjs/toolkit";
 import {StyleSheet, Alert, Dimensions} from "react-native";
+import Share from "react-native-share";
+import {exportScheduleToICS} from "../src/utils/calendar";
 import {getStr} from "../src/utils/i18n";
 import dayjs from "dayjs";
 import {MAX_UNIT_WIDTH, ScheduleScreen} from "../src/ui/schedule/schedule";
@@ -63,6 +65,7 @@ jest.mock("../src/utils/useResponsive", () => ({
 		isExpanded: mockIsWide,
 	}),
 }));
+jest.mock("react-native-share", () => ({open: jest.fn()}));
 jest.mock("../src/utils/calendar", () => ({exportScheduleToICS: jest.fn()}));
 jest.mock("../src/components/themedRefreshControl", () => ({
 	ThemedGestureRefreshControl: () => null,
@@ -257,6 +260,32 @@ const openSettings = async () => {
 		screen.getByRole("button", {name: getStr("scheduleSettings")}),
 	);
 };
+
+test("dismissing the ICS share sheet shows neither success nor failure", async () => {
+	await setup([]);
+	await act(async () => {
+		mockScheduleResponses[0]({
+			calendar: {...autumn, semesterName: "秋季", nextSemesterList: []},
+			schedule: [],
+		});
+	});
+	jest.mocked(exportScheduleToICS).mockResolvedValueOnce({
+		success: true,
+		method: "share",
+		filePath: "/schedule.ics",
+	});
+	jest.mocked(Share.open).mockResolvedValueOnce({
+		success: false,
+		dismissedAction: true,
+		message: "",
+	});
+	await openSettings();
+	await fireEvent.press(screen.getByText(getStr("scheduleExportICS")));
+	expect(Share.open).toHaveBeenCalledWith(
+		expect.objectContaining({url: "file:///schedule.ics", failOnCancel: false}),
+	);
+	expect(mockSnackbar).not.toHaveBeenCalled();
+});
 
 test("all schedule preferences live in the scrollable popup and controls keep it open", async () => {
 	const store = await setup([]);
