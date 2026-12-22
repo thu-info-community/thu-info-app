@@ -6,6 +6,7 @@ import {
 	ScheduleType,
 	TimeSlice,
 	isInSemester,
+	timeSlicesOverlap,
 } from "@thu-info/lib/src/models/schedule/schedule";
 
 export interface StoredSchedule extends Schedule {
@@ -108,11 +109,7 @@ export const scheduleConflicts = (
 ) =>
 	schedules.flatMap((schedule) =>
 		schedule.activeTime.base
-			.filter((a) =>
-				tester.activeTime.base.some(
-					(b) => a.endTime >= b.beginTime && a.beginTime <= b.endTime,
-				),
-			)
+			.filter((a) => tester.activeTime.base.some((b) => timeSlicesOverlap(a, b)))
 			.map((slice) => ({schedule, slice})),
 	);
 

@@ -198,6 +198,10 @@ export const mergeSchedules = (base: Schedule[]) => {
     return processedScheduleList;
 };
 
+// 日程按左闭右开区间处理，前一项结束时可以立即开始下一项。
+export const timeSlicesOverlap = (a: TimeSlice, b: TimeSlice): boolean =>
+    a.beginTime < b.endTime && b.beginTime < a.endTime;
+
 /**
  * 给定一个新计划以及一个计划列表，求出计划列表中所有和该新计划发生重叠的时间块
  * @param tester 新计划
@@ -213,9 +217,7 @@ export const getOverlappedBlock = (
     base.forEach((schedule) => {
         schedule.activeTime.base.forEach((a) => {
             tester.activeTime.base.forEach((b) => {
-                const overlap =
-                    a.endTime >= b.beginTime && a.beginTime <= b.endTime;
-                if (overlap) {
+                if (timeSlicesOverlap(a, b)) {
                     res.push([
                         schedule.name,
                         schedule.type,

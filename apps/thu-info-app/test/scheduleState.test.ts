@@ -1,8 +1,9 @@
 import {describe, expect, jest, test} from "@jest/globals";
 import dayjs from "dayjs";
-import {ScheduleType} from "@thu-info/lib/src/models/schedule/schedule";
+import {getOverlappedBlock, ScheduleType} from "@thu-info/lib/src/models/schedule/schedule";
 import {
 	Choice,
+	scheduleConflicts,
 	restoreScheduleState,
 	serializeScheduleState,
 	decodeScheduleState,
@@ -28,6 +29,27 @@ const official = () =>
 	plan([time("2025-09-17")], {type: ScheduleType.PRIMARY, category: "课程"});
 const fetch = (schedule = [official()], semesterId = autumn.semesterId) =>
 	scheduleFetch({schedule, semesterId});
+
+test.each([
+	["08:00", "09:00", false],
+	["10:00", "11:00", false],
+	["08:00", "09:01", true],
+	["09:59", "11:00", true],
+	["09:00", "10:00", true],
+	["09:15", "09:45", true],
+	["08:00", "11:00", true],
+] as const)("conflicts with 09:00–10:00 for %s–%s: %s", (begin, end, overlaps) => {
+	const date = "2025-09-17";
+	const slice = time(date, "09:00", "10:00");
+	const existing = {...plan([slice]), localId: "meeting"};
+	const candidate = plan([time(date, begin, end)]);
+	expect(scheduleConflicts(candidate, [existing])).toEqual(
+		overlaps ? [{schedule: existing, slice}] : [],
+	);
+	expect(getOverlappedBlock(candidate, [existing])).toEqual(
+		overlaps ? [[existing.name, existing.type, slice]] : [],
+	);
+});
 
 test("separate additions remain independent even with the same name, location and time", () => {
 	let state = reduce(undefined, scheduleAddCustom(plan()));
