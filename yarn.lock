@@ -10416,9 +10416,9 @@ test-exclude@^7.0.1:
     minimatch "^10.2.2"
 
 test-renderer@^1.2.0:
-  version "1.3.3"
-  resolved "https://registry.yarnpkg.com/test-renderer/-/test-renderer-1.3.3.tgz#fab65b24f61041836354a0ba12dac4c6d28bca0e"
-  integrity sha512-iQeneUQbkrebpBvJotJMhPKYuRyxyTm1m5iMPSfeimlNgiS3rG4F3xRKSHyXmcw7BjNjGMZmB8SY5V3bnw00pw==
+  version "1.3.4"
+  resolved "https://registry.yarnpkg.com/test-renderer/-/test-renderer-1.3.4.tgz#a488594f7e62a3916d0cd033bd9609015e3139ff"
+  integrity sha512-qUBJBgDZE/BjppGju52qBHZwuhPtjrz7zWYAb7r3I67rQPg7mjBOi3ZKbLGD1W+ih2rjNZ6rmg0UbXeUDpTphQ==
   dependencies:
     "@types/react-reconciler" "~0.34.1"
     react-reconciler "~0.34.0"
