@@ -1,10 +1,12 @@
 import {PropsWithChildren} from "react";
-import {Text, TouchableOpacity, View, StyleSheet} from "react-native";
+import {Platform, Text, TouchableOpacity, View, StyleSheet} from "react-native";
 import {helper} from "../../redux/store";
 import {paginatedRefreshListScreen} from "../../components/settings/paginatedRefreshListScreen";
 import {RootNav} from "../../components/Root";
 import {getStr} from "../../utils/i18n";
 import {Snackbar} from "react-native-snackbar";
+import {NetworkRetry} from "../../components/easySnackbars";
+import {shareInvoicePDF} from "../../utils/shareFile";
 
 export const InvoiceScreen = paginatedRefreshListScreen(
 	(_: PropsWithChildren<{navigation: RootNav}>, page) =>
@@ -26,12 +28,18 @@ export const InvoiceScreen = paginatedRefreshListScreen(
 						text: getStr("loading"),
 						duration: Snackbar.LENGTH_SHORT,
 					});
-					helper.getInvoicePDF(String(invoice.uuid)).then((pdf) => {
-						navigation.navigate("InvoicePDF", {
-							base64: pdf,
-							filename: `${invoice.financial_item_name}-${invoice.inv_no}`,
-						});
-					});
+					helper
+						.getInvoicePDF(String(invoice.uuid))
+						.then((base64) => {
+							const filename = `${invoice.financial_item_name}-${invoice.inv_no}`;
+							// react-native-pdf has no HarmonyOS viewer.
+							if (Platform.OS === "android" || Platform.OS === "ios") {
+								navigation.navigate("InvoicePDF", {base64, filename});
+							} else {
+								shareInvoicePDF(base64, filename);
+							}
+						})
+						.catch(NetworkRetry);
 				}}>
 				<View
 					style={{

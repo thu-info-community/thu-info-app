@@ -14,3 +14,6 @@ export const shareFile = async (options: ShareOptions): Promise<boolean> => {
 		return false;
 	}
 };
+
+export const shareInvoicePDF = (base64: string, filename: string) =>
+	shareFile({url: `data:application/pdf;base64,${base64}`, filename});
