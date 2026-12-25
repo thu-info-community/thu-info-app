@@ -495,7 +495,7 @@ export const getInvoiceList = (helper: InfoHelper, page: number): Promise<{data:
                 sort: "desc",
             }).then(JSON.parse);
         },
-        MOCK_INVOICE_DATA,
+        page === 1 ? MOCK_INVOICE_DATA : {data: [], count: MOCK_INVOICE_DATA.count},
     );
 
 export const getInvoicePDF = (helper: InfoHelper, uuid: string): Promise<string> =>
