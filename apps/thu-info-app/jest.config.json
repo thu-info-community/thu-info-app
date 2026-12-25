@@ -4,7 +4,10 @@
         "<rootDir>/.jestsetup.js"
     ],
     "moduleNameMapper": {
-        "^@react-native/assets-registry/registry$": "<rootDir>/../../node_modules/react-native/src/asset-registry.js"
+        "^@react-native/assets-registry/registry$": [
+            "<rootDir>/../../node_modules/react-native/src/asset-registry.js",
+            "<rootDir>/../../node_modules/@react-native/assets-registry/registry.js"
+        ]
     },
     "testPathIgnorePatterns": [
         "oh_modules",
