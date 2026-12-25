@@ -1,5 +1,5 @@
 import {RootNav} from "../../components/Root";
-import {Platform, ScrollView, useColorScheme, View} from "react-native";
+import {ScrollView, useColorScheme, View} from "react-native";
 import {SecondaryItem, styles} from "../../components/home/secondaryItems";
 import IconExpenditure from "../../assets/icons/IconExpenditure";
 import IconBankPayment from "../../assets/icons/IconBankPayment";
@@ -39,7 +39,7 @@ export const FinanceScreen = ({navigation}: {navigation: RootNav}) => {
 						}}
 					/>
 				)}
-				{(!disabledFunction.includes("invoice") && (Platform.OS === "android" || Platform.OS === "ios")) && (
+				{!disabledFunction.includes("invoice") && (
 					<SecondaryItem
 						title="invoice"
 						destKey="invoice"

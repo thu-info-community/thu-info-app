@@ -122,7 +122,7 @@ import {ScheduleSyncScreen} from "../ui/schedule/scheduleSync";
 import {LoginScreen} from "../ui/settings/login";
 import {useSelector} from "react-redux";
 import {useHasAppUpdate} from "../utils/checkUpdate";
-import {shareFile} from "../utils/shareFile";
+import {shareInvoicePDF} from "../utils/shareFile";
 import {NetworkScreen} from "../ui/home/network";
 import {NetworkDetailScreen as NetworkDetailScreen} from "../ui/home/networkDetail";
 import {NetworkOnlineDevicesScreen as NetworkOnlineDevicesScreen} from "../ui/home/networkOnlineDevices";
@@ -675,10 +675,7 @@ export const Root = () => {
 					headerRight: () => (
 						<HeaderActionButton
 							onPress={() => {
-								shareFile({
-									url: `data:application/pdf;base64,${base64}`,
-									filename,
-								});
+								shareInvoicePDF(base64, filename);
 							}}>
 							<IconShare height={24} width={24} />
 						</HeaderActionButton>
