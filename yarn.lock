@@ -2400,10 +2400,10 @@
     prompts "^2.4.2"
     semver "^7.5.2"
 
-"@react-native-community/slider@5.2.2":
-  version "5.2.2"
-  resolved "https://registry.yarnpkg.com/@react-native-community/slider/-/slider-5.2.2.tgz#3b6696a497201227fd7866f8792dda90850c99c2"
-  integrity sha512-KdWURcFqHZ/nvQwt9S7P2PHBREl83GZeflWZU1VpR/qJ+lF/mdiOBZshJQztE2hBDgW5iBIrRb3RY9uAie5k/w==
+"@react-native-community/slider@5.2.3":
+  version "5.2.3"
+  resolved "https://registry.yarnpkg.com/@react-native-community/slider/-/slider-5.2.3.tgz#42ee995bf1a51393d6fd47c693494ae96b510ad4"
+  integrity sha512-1ds1OG+F0z75a23M14TA5eCPAGkfCWWrtR001FKIO6dAP1mNnpprhr+LUeCaP1nHbnQQCO8fVeDo6X+dQv99Dg==
 
 "@react-native/asset-utils@0.88.1":
   version "0.88.1"
