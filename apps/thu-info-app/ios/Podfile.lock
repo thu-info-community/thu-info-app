@@ -1584,7 +1584,7 @@ PODS:
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
-  - react-native-slider (5.2.2):
+  - react-native-slider (5.2.3):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
@@ -1598,7 +1598,7 @@ PODS:
     - React-graphics
     - React-ImageManager
     - React-jsi
-    - react-native-slider/common (= 5.2.2)
+    - react-native-slider/common (= 5.2.3)
     - React-NativeModulesApple
     - React-RCTFabric
     - React-renderercss
@@ -1608,7 +1608,7 @@ PODS:
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
     - Yoga
-  - react-native-slider/common (5.2.2):
+  - react-native-slider/common (5.2.3):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
@@ -2725,7 +2725,7 @@ SPEC CHECKSUMS:
   react-native-get-random-values: 625b34d7f8a66d85c594071603f748d756bd90da
   react-native-pdf: 4367fe3940668c9549ac90b44998312b99e53f7d
   react-native-safe-area-context: 56700b839169ce88ffcec68c40447916fe512462
-  react-native-slider: 5f655882a4ec96c21d705abb305419c257a2f12b
+  react-native-slider: b26961d3bf00b5aefce8c90cbe31b9809a02f9b1
   react-native-version-number: 3d74b5224ca4e1032b1593937d86d3f3c94bf95c
   react-native-webview: 3a3d1fd130d39e4dcabeebe89e6b245478ee177e
   React-NativeModulesApple: 8cfb2f308f48c48068c96b932e7f0e4297c23342
