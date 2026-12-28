@@ -9,7 +9,6 @@ import android.os.Bundle
 import android.view.View
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate
-import com.facebook.react.defaults.DefaultNewArchitectureEntryPoint.fabricEnabled
 import com.facebook.react.defaults.DefaultReactActivityDelegate
 import com.facebook.react.uimanager.DisplayMetricsHolder
 import com.unidy2002.thuinfo.widget.WidgetLaunchStore
@@ -78,12 +77,8 @@ class MainActivity : ReactActivity() {
             ?.emitDeviceEvent("widgetLaunch")
     }
 
-    /**
-     * Returns the instance of the [ReactActivityDelegate]. We use [DefaultReactActivityDelegate]
-     * which allows you to enable New Architecture with a single boolean flags [fabricEnabled]
-     */
     override fun createReactActivityDelegate(): ReactActivityDelegate =
-        DefaultReactActivityDelegate(this, mainComponentName, fabricEnabled)
+        DefaultReactActivityDelegate(this, mainComponentName)
 
     companion object {
         /** Android's conventional tablet threshold (`sw600dp`). */
