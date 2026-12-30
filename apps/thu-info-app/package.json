@@ -101,7 +101,7 @@
 		"@react-native/jest-preset": "0.89.1",
 		"@react-native/metro-config": "0.89.1",
 		"@react-native/typescript-config": "0.89.1",
-		"@testing-library/react-native": "14.1.1",
+		"@testing-library/react-native": "14.2.0",
 		"@types/connect": "3.4.38",
 		"@types/md5": "2.3.6",
 		"@types/react": "19.3.4",
