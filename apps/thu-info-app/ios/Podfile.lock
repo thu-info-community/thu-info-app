@@ -1837,7 +1837,7 @@ PODS:
     - Yoga
   - react-native-version-number (0.3.6):
     - React
-  - react-native-webview (14.0.1):
+  - react-native-webview (17.2.0):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
@@ -3003,7 +3003,7 @@ SPEC CHECKSUMS:
   react-native-safe-area-context: f240bd541c52942ff2b1904e9124e57a56ede020
   react-native-slider: a901267f8fa7e7c2e1a498428f9030fcfecbba65
   react-native-version-number: 3d74b5224ca4e1032b1593937d86d3f3c94bf95c
-  react-native-webview: 85ed0525c9109400ff21a94909566aaa308586dd
+  react-native-webview: ce87eabd4fee6694dcb97078c782cbbfec6777ed
   React-NativeModulesApple: 6710336db4e7f681d0c6a5c5348afc4705b0b38e
   React-networking: 53e2e426f860126e7816c5bf55affac1e526b4d6
   React-oscompat: 11c60adc0245a607f8a513dd65fcce0a7e5dbbae
